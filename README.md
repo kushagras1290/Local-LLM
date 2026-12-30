@@ -133,7 +133,7 @@ export PYTHONPATH=tests
 .venv/bin/python scripts/model_lock.py -- .venv/bin/python scripts/benchmark.py out.json
 ```
 
-Desktop, memory, voice and media tests need their helpers built first. Set `SUAR_HOME` to a scratch folder to try things without touching real state.
+Keep the clone inside your home folder: one sandbox test depends on it. Desktop, memory, voice and media tests need their helpers built first. Set `SUAR_HOME` to a scratch folder to try things without touching real state.
 
 - [Threat model and known limits](docs/threat-model/README.md)
 - [Runbook](docs/runbooks/README.md)
