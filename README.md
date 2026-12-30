@@ -13,8 +13,8 @@ SUAR acts on your Mac: it can read and change files, run commands, open apps and
 Needs Apple Silicon, macOS 26 or newer (developed on macOS 27), about 16 GB of memory, 5 GB of disk, the Command Line Tools and [uv](https://docs.astral.sh/uv/).
 
 ```sh
-git clone https://github.com/kushagras1290/suar.git
-cd suar
+git clone https://github.com/kushagras1290/Local-LLM.git
+cd Local-LLM
 scripts/setup.sh          # downloads the 2.3 GB model and checks every file against a pinned digest
 .venv/bin/suar service start
 ```
