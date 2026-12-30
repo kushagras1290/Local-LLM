@@ -1,0 +1,686 @@
+{
+ "note": "Synthetic notes and queries for the memory retrieval benchmark. See benchmark.py.",
+ "records": [
+  [
+   "a01",
+   "atlas",
+   "fact",
+   "The Atlas API server listens on port 8443 behind nginx; the health check is GET /healthz."
+  ],
+  [
+   "a02",
+   "atlas",
+   "procedure",
+   "To release Atlas: bump the version in pyproject.toml, run scripts/release.sh, then tag the commit."
+  ],
+  [
+   "a03",
+   "atlas",
+   "fact",
+   "The staging database is rebuilt from the nightly snapshot every Monday at 06:00."
+  ],
+  [
+   "a04",
+   "atlas",
+   "preference",
+   "Use pytest with the -q flag; never commit directly to main, always open a pull request."
+  ],
+  [
+   "a05",
+   "atlas",
+   "fact",
+   "The flaky test test_export_roundtrip fails when the tmp directory is on a network volume."
+  ],
+  [
+   "a06",
+   "atlas",
+   "procedure",
+   "Rotate the TLS certificate with scripts/renew_cert.sh; it must be done before the 1st of each quarter."
+  ],
+  [
+   "a07",
+   "atlas",
+   "fact",
+   "Maya reviews all changes to the billing module; Tom owns the deployment pipeline."
+  ],
+  [
+   "a08",
+   "atlas",
+   "feedback",
+   "Summaries of code changes were too long; keep them under five bullet points."
+  ],
+  [
+   "a09",
+   "atlas",
+   "fact",
+   "Config lives in config/atlas.toml; secrets are read from the macOS Keychain, not from files."
+  ],
+  [
+   "a10",
+   "atlas",
+   "fact",
+   "The CI runner has only 8 GB of RAM, so the integration suite must run with two workers."
+  ],
+  [
+   "a11",
+   "atlas",
+   "procedure",
+   "When a migration fails, restore the snapshot first, then rerun alembic upgrade head."
+  ],
+  [
+   "a12",
+   "atlas",
+   "preference",
+   "Write commit messages in the imperative mood with a scope prefix like feat(api)."
+  ],
+  [
+   "a13",
+   "atlas",
+   "fact",
+   "Customer Northwind is on the legacy v1 endpoints until March; do not remove them."
+  ],
+  [
+   "a14",
+   "atlas",
+   "fact",
+   "Logs are shipped to the logs/atlas directory and rotated at 50 MB."
+  ],
+  [
+   "a15",
+   "atlas",
+   "feedback",
+   "The agent ran the full test suite for a docs change; run only the affected tests."
+  ],
+  [
+   "a16",
+   "atlas",
+   "fact",
+   "The mobile client caches responses for ten minutes, so API changes appear delayed."
+  ],
+  [
+   "a17",
+   "atlas",
+   "procedure",
+   "To profile slow requests enable ATLAS_TRACE=1 and open the flame graph in traces/."
+  ],
+  [
+   "a18",
+   "atlas",
+   "fact",
+   "Dependency upgrades are batched on the first Friday of the month."
+  ],
+  [
+   "a19",
+   "atlas",
+   "fact",
+   "The search service uses SQLite FTS5 and is rebuilt by running make reindex."
+  ],
+  [
+   "a20",
+   "atlas",
+   "preference",
+   "Prefer the standard library over new dependencies unless there is a measured need."
+  ],
+  [
+   "h01",
+   "home",
+   "preference",
+   "I drink oat milk flat whites; no sugar."
+  ],
+  [
+   "h02",
+   "home",
+   "fact",
+   "The boiler was serviced in October; the next service is due in a year by Harlow Heating."
+  ],
+  [
+   "h03",
+   "home",
+   "fact",
+   "Recycling is collected on Tuesdays, general waste every second Thursday."
+  ],
+  [
+   "h04",
+   "home",
+   "fact",
+   "The spare house key is with the neighbour at number 14."
+  ],
+  [
+   "h05",
+   "home",
+   "procedure",
+   "To reset the router hold the button for ten seconds, then wait for the green light."
+  ],
+  [
+   "h06",
+   "home",
+   "fact",
+   "Car insurance renews on 12 May with Aviva; the policy documents are in Documents/car."
+  ],
+  [
+   "h07",
+   "home",
+   "preference",
+   "Book trains in the quiet carriage, forward-facing window seat."
+  ],
+  [
+   "h08",
+   "home",
+   "fact",
+   "Sam is allergic to peanuts and shellfish."
+  ],
+  [
+   "h09",
+   "home",
+   "fact",
+   "The dentist is Dr. Okafor at Bridge Street Dental; check-ups every six months."
+  ],
+  [
+   "h10",
+   "home",
+   "feedback",
+   "Shopping lists should be grouped by supermarket aisle."
+  ],
+  [
+   "h11",
+   "home",
+   "fact",
+   "The Wi-Fi printer is the Brother HL-L2350 in the study; it needs A4 paper."
+  ],
+  [
+   "h12",
+   "home",
+   "fact",
+   "Gym membership is paid on the 3rd of each month by direct debit."
+  ],
+  [
+   "h13",
+   "home",
+   "procedure",
+   "Water the tomato plants every other day in summer and feed them weekly."
+  ],
+  [
+   "h14",
+   "home",
+   "fact",
+   "Passport expires in August 2031."
+  ],
+  [
+   "h15",
+   "home",
+   "preference",
+   "For dinner recipes prefer vegetarian meals that take under 40 minutes."
+  ],
+  [
+   "h16",
+   "home",
+   "fact",
+   "The piano tuner comes twice a year, in spring and autumn."
+  ],
+  [
+   "h17",
+   "home",
+   "fact",
+   "Bins go out the evening before collection."
+  ],
+  [
+   "h18",
+   "home",
+   "fact",
+   "The family calendar is shared in the Home calendar; school holidays are marked there."
+  ],
+  [
+   "h19",
+   "home",
+   "procedure",
+   "Defrost the freezer when the ice is thicker than a finger; towels are in the hall cupboard."
+  ],
+  [
+   "h20",
+   "home",
+   "fact",
+   "The vet for the cat Miso is Riverside Vets; vaccinations are due each January."
+  ],
+  [
+   "l01",
+   "ledger",
+   "fact",
+   "Invoices are numbered INV-YYYY-NNNN and stored in finance/invoices."
+  ],
+  [
+   "l02",
+   "ledger",
+   "fact",
+   "The VAT return is filed quarterly; the accountant is Dana Whitfield."
+  ],
+  [
+   "l03",
+   "ledger",
+   "procedure",
+   "To reconcile the bank statement export CSV from the bank and run tools/reconcile.py."
+  ],
+  [
+   "l04",
+   "ledger",
+   "fact",
+   "Client Halvorsen pays 60 days late on average; send reminders at 30 days."
+  ],
+  [
+   "l05",
+   "ledger",
+   "preference",
+   "Round all report figures to whole pounds."
+  ],
+  [
+   "l06",
+   "ledger",
+   "fact",
+   "Payroll runs on the 25th; salaries total about 41,000 a month."
+  ],
+  [
+   "l07",
+   "ledger",
+   "fact",
+   "The company card limit is 5,000 and statements close on the 20th."
+  ],
+  [
+   "l08",
+   "ledger",
+   "feedback",
+   "Expense summaries should list the largest items first."
+  ],
+  [
+   "l09",
+   "ledger",
+   "fact",
+   "Depreciation for laptops is three years straight line."
+  ],
+  [
+   "l10",
+   "ledger",
+   "procedure",
+   "Year-end close: lock the ledger, export the trial balance, send it to the accountant."
+  ],
+  [
+   "l11",
+   "ledger",
+   "fact",
+   "Mileage is reimbursed at 45p per mile for the first 10,000 miles."
+  ],
+  [
+   "l12",
+   "ledger",
+   "fact",
+   "Subscriptions are reviewed every January; cancel anything unused for 90 days."
+  ],
+  [
+   "l13",
+   "ledger",
+   "preference",
+   "Charts in finance reports use the blue and grey palette."
+  ],
+  [
+   "l14",
+   "ledger",
+   "fact",
+   "The Halvorsen contract renewal is negotiated by Priya in November."
+  ],
+  [
+   "l15",
+   "ledger",
+   "fact",
+   "Office rent is 2,300 a month, due on the 1st, paid to Castlegate Estates."
+  ]
+ ],
+ "queries": [
+  [
+   "exact",
+   "atlas",
+   "scripts/release.sh",
+   [
+    "a02"
+   ]
+  ],
+  [
+   "exact",
+   "atlas",
+   "port 8443",
+   [
+    "a01"
+   ]
+  ],
+  [
+   "exact",
+   "atlas",
+   "test_export_roundtrip",
+   [
+    "a05"
+   ]
+  ],
+  [
+   "exact",
+   "atlas",
+   "config/atlas.toml",
+   [
+    "a09"
+   ]
+  ],
+  [
+   "exact",
+   "atlas",
+   "ATLAS_TRACE",
+   [
+    "a17"
+   ]
+  ],
+  [
+   "exact",
+   "atlas",
+   "Northwind legacy endpoints",
+   [
+    "a13"
+   ]
+  ],
+  [
+   "exact",
+   "home",
+   "Brother HL-L2350",
+   [
+    "h11"
+   ]
+  ],
+  [
+   "exact",
+   "home",
+   "Aviva car insurance",
+   [
+    "h06"
+   ]
+  ],
+  [
+   "exact",
+   "home",
+   "Dr. Okafor",
+   [
+    "h09"
+   ]
+  ],
+  [
+   "exact",
+   "home",
+   "recycling Tuesdays",
+   [
+    "h03"
+   ]
+  ],
+  [
+   "exact",
+   "ledger",
+   "tools/reconcile.py",
+   [
+    "l03"
+   ]
+  ],
+  [
+   "exact",
+   "ledger",
+   "INV-YYYY-NNNN",
+   [
+    "l01"
+   ]
+  ],
+  [
+   "variant",
+   "atlas",
+   "releasing a new version",
+   [
+    "a02"
+   ]
+  ],
+  [
+   "variant",
+   "atlas",
+   "rotating certificates",
+   [
+    "a06"
+   ]
+  ],
+  [
+   "variant",
+   "atlas",
+   "failed migrations",
+   [
+    "a11"
+   ]
+  ],
+  [
+   "variant",
+   "atlas",
+   "who reviews billing changes",
+   [
+    "a07"
+   ]
+  ],
+  [
+   "variant",
+   "atlas",
+   "upgrading dependencies",
+   [
+    "a18"
+   ]
+  ],
+  [
+   "variant",
+   "atlas",
+   "profiling requests",
+   [
+    "a17"
+   ]
+  ],
+  [
+   "variant",
+   "home",
+   "resetting the router",
+   [
+    "h05"
+   ]
+  ],
+  [
+   "variant",
+   "home",
+   "watering tomatoes",
+   [
+    "h13"
+   ]
+  ],
+  [
+   "variant",
+   "home",
+   "allergies",
+   [
+    "h08"
+   ]
+  ],
+  [
+   "variant",
+   "home",
+   "passport expiry",
+   [
+    "h14"
+   ]
+  ],
+  [
+   "variant",
+   "ledger",
+   "reconciling bank statements",
+   [
+    "l03"
+   ]
+  ],
+  [
+   "variant",
+   "ledger",
+   "reimbursing mileage",
+   [
+    "l11"
+   ]
+  ],
+  [
+   "paraphrase",
+   "atlas",
+   "how do I ship a build to users",
+   [
+    "a02"
+   ]
+  ],
+  [
+   "paraphrase",
+   "atlas",
+   "which address does the backend accept connections on",
+   [
+    "a01"
+   ]
+  ],
+  [
+   "paraphrase",
+   "atlas",
+   "what should I do when the schema update breaks",
+   [
+    "a11"
+   ]
+  ],
+  [
+   "paraphrase",
+   "atlas",
+   "how verbose should my write-ups of diffs be",
+   [
+    "a08"
+   ]
+  ],
+  [
+   "paraphrase",
+   "atlas",
+   "where are credentials kept",
+   [
+    "a09"
+   ]
+  ],
+  [
+   "paraphrase",
+   "atlas",
+   "why do phone users see stale data",
+   [
+    "a16"
+   ]
+  ],
+  [
+   "paraphrase",
+   "atlas",
+   "memory limits on the build machine",
+   [
+    "a10"
+   ]
+  ],
+  [
+   "paraphrase",
+   "home",
+   "what coffee do I like",
+   [
+    "h01"
+   ]
+  ],
+  [
+   "paraphrase",
+   "home",
+   "when does the rubbish get picked up",
+   [
+    "h03",
+    "h17"
+   ]
+  ],
+  [
+   "paraphrase",
+   "home",
+   "who has a copy of the door key",
+   [
+    "h04"
+   ]
+  ],
+  [
+   "paraphrase",
+   "home",
+   "foods we must avoid",
+   [
+    "h08"
+   ]
+  ],
+  [
+   "paraphrase",
+   "home",
+   "where should I sit on rail journeys",
+   [
+    "h07"
+   ]
+  ],
+  [
+   "paraphrase",
+   "ledger",
+   "who does our taxes",
+   [
+    "l02"
+   ]
+  ],
+  [
+   "paraphrase",
+   "ledger",
+   "when do staff get paid",
+   [
+    "l06"
+   ]
+  ],
+  [
+   "paraphrase",
+   "ledger",
+   "slow-paying customer",
+   [
+    "l04"
+   ]
+  ],
+  [
+   "negative",
+   "atlas",
+   "payroll salaries",
+   []
+  ],
+  [
+   "negative",
+   "home",
+   "TLS certificate",
+   []
+  ],
+  [
+   "negative",
+   "ledger",
+   "spare house key",
+   []
+  ],
+  [
+   "negative",
+   "atlas",
+   "Halvorsen",
+   []
+  ],
+  [
+   "negative",
+   "home",
+   "invoices",
+   []
+  ],
+  [
+   "negative",
+   "ledger",
+   "peanuts allergy",
+   []
+  ]
+ ]
+}

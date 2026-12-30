@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.suar.voice</string>
+<key>CFBundleName</key><string>SUAR Voice</string>
+<key>CFBundleExecutable</key><string>suar-voice</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>NSMicrophoneUsageDescription</key><string>SUAR listens only during a voice session that you start, and stops when the session ends.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>SUAR turns what you say into text on this Mac during a voice session that you start. Nothing is sent to a server.</string>
+</dict></plist>
